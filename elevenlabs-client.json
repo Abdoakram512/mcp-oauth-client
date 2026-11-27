@@ -1,0 +1,16 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/Abdoakram512/mcp-oauth-client@main/elevenlabs-client.json",
+  "client_name": "Antigravity ElevenLabs MCP",
+  "redirect_uris": [
+    "http://localhost:15847/oauth/callback",
+    "http://127.0.0.1:15847/oauth/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
